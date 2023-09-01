@@ -1,0 +1,1 @@
+[Authentication](https://github.com/hzrbasaran/HiBaPaximum/wiki/Authentication) - [Autocomplete](https://github.com/hzrbasaran/HiBaPaximum/wiki/Autocomplete) - [Search By Hotel](https://github.com/hzrbasaran/HiBaPaximum/wiki/Search-By-Hotel) - [Search By Region](https://github.com/hzrbasaran/HiBaPaximum/wiki/Search-By-Region)
